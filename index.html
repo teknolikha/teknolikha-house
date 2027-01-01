@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Farm bungalow exterior concept</title>
-<meta name="claude:search" content="Exterior design concept for a single-storey modern minimalist bungalow on a 15 by 20 m farm lot. Shows rendered views, a 3D model to turn and zoom, four elevations, a site plan, roof and solar layout, mango garden, materials and floor plan changes. White, grey and charcoal look. Also called a house design, architectural concept or perspective.">
+<meta name="claude:search" content="Exterior design concept for a single-storey modern tropical bungalow on a 15 by 20 m farm lot. Shows rendered views, a 3D model to turn and zoom, four elevations, a site plan, roof and solar layout, mango garden, materials and floor plan changes. Cream, charcoal, stone and warm wood look. Also called a house design, architectural concept or perspective.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
@@ -23,6 +23,7 @@ p,li{max-width:68ch}
 .char{background:#26292b;color:#efede8;--soft:#b4b7b6;--line:#4a4f51}
 .stack>*+*{margin-top:14px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3.5vw,52px);align-items:start}
+.plan{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
 .soft{color:var(--soft)}
 figcaption{padding-top:8px;font-size:14px;color:var(--soft)}
 .intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 52px;align-items:end;padding-block:clamp(22px,3vw,40px)}
@@ -44,16 +45,16 @@ dl.key dt{font-size:14px;color:var(--soft)}dl.key dd{font-size:clamp(21px,2.5vw,
 .list{list-style:none;padding:0;margin-top:20px}.list li{padding:14px 0;border-top:1px solid var(--line);max-width:none}.list b{display:block;font-weight:600}
 svg text{fill:var(--ink);font:500 .5px "Instrument Sans",system-ui,sans-serif}
 a{color:inherit}
-@media(max-width:760px){.two,.intro,.elev{grid-template-columns:minmax(0,1fr)}.mats,dl.key{grid-template-columns:repeat(2,minmax(0,1fr))}#stage{aspect-ratio:4/3}}
+@media(max-width:760px){.two,.plan,.intro,.elev{grid-template-columns:minmax(0,1fr)}.mats,dl.key{grid-template-columns:repeat(2,minmax(0,1fr))}#stage{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header>
-  <img src="img/hero.jpg" width="1700" height="956" alt="White flat-roofed bungalow seen from the corner of the two roads, with a grey porch, wood door and mango trees beside a seating area">
+  <img src="img/hero.jpg" width="1600" height="900" alt="Cream flat-roofed bungalow with a charcoal roof band, stone porch columns, wood slats and tropical plants">
   <div class="band intro">
-    <h1>A white farm bungalow with a hidden solar roof and a mango-shaded garden</h1>
-    <p>Your floor plan, kept almost as drawn, in a modern minimalist shell: white walls, grey window frames, charcoal metal and one warm wood door. The house sits to the south-east of the lot, which leaves the cooler north side for the garden.</p>
+    <h1>A cream and stone farm bungalow with a hidden solar roof and a mango garden</h1>
+    <p>Your floor plan, enlarged to 84 sqm, with the look of your initial design: cream walls, a wide charcoal roof band, stone porch columns, and warm wood on the doors, slats and porch ceiling. The house sits to the south-east of the lot, which leaves the cooler north side for the garden.</p>
   </div>
 </header>
 <nav aria-label="Sections"><a href="#model">3D model</a><a href="#sides">Four sides</a><a href="#site">Site plan</a><a href="#garden">Garden</a><a href="#roof">Roof and solar</a><a href="#heat">Heat and security</a><a href="#materials">Materials</a><a href="#plan">Floor plan changes</a><a href="#next">Next steps</a></nav>
@@ -65,11 +66,13 @@ a{color:inherit}
   <div class="btns" id="cams"></div>
 </section>
 
+<figure><img src="img/close.jpg" width="1600" height="900" loading="lazy" alt="Porch with stone columns, wood ceiling, wood slats, two rattan chairs and wall lamps"></figure>
+
 <section class="band" id="sides">
   <h2>The main windows and doors follow your floor plan</h2>
   <div class="elev" id="elev"></div>
   <dl class="key">
-    <div><dt>Main walls</dt><dd>8.15 × 9.55 m</dd></div>
+    <div><dt>Main walls</dt><dd>8.45 × 9.95 m</dd></div>
     <div><dt>Ground to roof edge</dt><dd>4.8 m</dd></div>
     <div><dt>Ceiling height</dt><dd>3.0 m</dd></div>
     <div><dt>Floor above ground</dt><dd>0.45 m</dd></div>
@@ -77,36 +80,39 @@ a{color:inherit}
 </section>
 
 <section class="band wall" id="site">
-  <div class="two">
+  <div class="two plan">
     <figure><svg id="plot" viewBox="-3.6 -1.5 20.6 25" role="img" aria-label="Site plan of the 15 by 20 metre lot with house, garden, paths and roads"></svg></figure>
     <div class="stack">
       <h2>The house moves off the boundary; the garden goes north</h2>
       <ul class="list">
-        <li><b>East side: about 2.1 m clear</b>Your drawing shows the house almost on the east line. This gives the bedroom and bathroom windows air and matches the 2 m side yard commonly cited for detached houses.</li>
+        <li><b>East side: 2.0 m clear</b>Your drawing shows the house almost on the east line. This gives the bedroom and bathroom windows air and matches the 2 m side yard commonly cited for detached houses.</li>
         <li><b>South side: 4.5 m clear</b>Enough for a front yard along the second road, a kitchen path and the septic tank.</li>
-        <li><b>North side: about 6 m clear</b>Room for two mango trees and the seating area. The sun is mostly in the south from about September to April, so trees here shade the solar panels least.</li>
-        <li><b>West side: 4.8 m to the wall, 2.8 m to the porch</b>Ask the building office whether the porch may stand inside the front yard.</li>
+        <li><b>North side: 5.5 m clear</b>Room for two mango trees and the seating area. The sun is mostly in the south from about September to April, so trees here shade the solar panels least.</li>
+        <li><b>West side: 4.5 m to the wall, 2.5 m to the porch</b>Ask the building office whether the porch may stand inside the front yard.</li>
       </ul>
     </div>
   </div>
+  <h3 style="margin-top:44px;font-size:22px">Room sizes inside the house</h3>
+  <p style="margin-top:6px">Measured between wall centres, west to east first. The clear space inside each room is about 0.1 to 0.15 m less. Blue lines are windows. The CR, storage and pantry doors open outward to save space.</p>
+  <figure style="margin-top:18px"><svg id="inside" viewBox="-3.1 -1.85 13.4 13.4" style="display:block;width:100%;max-width:820px;margin:auto" role="img" aria-label="Floor plan of the house with the size of every room and wall"></svg></figure>
 </section>
 
 <section class="band" id="garden">
   <div class="two">
-    <figure><img src="img/garden.jpg" width="1700" height="956" loading="lazy" alt="Paved seating area with bench, table and chairs beside a mango tree"><figcaption>The garden with trees kept at 4 to 5 m. New trees will start much smaller.</figcaption></figure>
+    <figure><img src="img/garden.jpg" width="1600" height="900" loading="lazy" alt="Paved seating area with bench, table and chairs beside a mango tree"><figcaption>The garden with trees kept at 4 to 5 m. New trees will start much smaller.</figcaption></figure>
     <div class="stack">
       <h2>Two mango trees shade a simple paved square</h2>
       <p>The seating area is 3.4 × 3.4 m of plain concrete pavers, with an L-shaped bench, a low table and two chairs for about six people. One tree stands to the west to block the afternoon sun. The other stands to the east for the morning.</p>
       <p><b>Buy grafted mango trees.</b> They stay smaller and usually fruit in about 3 to 5 years. Prune yearly to 4 to 5 m tall, or they will outgrow this lot and shade the roof.</p>
       <p><b>Keep them 2 m or more from the lot lines</b> and at least 3.5 m from the house and well away from the septic tank. They are drawn that way here.</p>
       <p><b>For the first few years,</b> use a large garden umbrella with a heavy base. Real tree shade takes time.</p>
-      <p class="soft">Low grasses and shrubs along the walls need little care. The lawn can wait until the house is finished.</p>
+      <p class="soft">Along the walls: tall broad-leaf plants, red ti plants, pale variegated plants and a low green edge. All are common in local nurseries. Keep soil and mulch below the wall base so termites and damp stay out.</p>
     </div>
   </div>
 </section>
 
 <section class="char" id="roof">
-  <img src="img/roof.jpg" width="1700" height="956" loading="lazy" alt="Roof from above showing ten solar panels behind the parapet">
+  <img src="img/roof.jpg" width="1600" height="900" loading="lazy" alt="Roof from above showing ten solar panels behind the parapet">
   <div class="band">
     <h2>It looks flat from the road, but it drains like a proper roof</h2>
     <dl class="key">
@@ -136,31 +142,33 @@ a{color:inherit}
     <div class="stack">
       <h2>The front faces the hot afternoon sun, so it does the most work</h2>
       <ul class="list">
-        <li><b>Porch roof extended to the dining window</b>One canopy shades the door, the porch and the glass.</li>
-        <li><b>Charcoal screen beside the porch</b>Vertical metal slats cut low sun and give the dining table privacy.</li>
-        <li><b>Grey boxes around the other two front windows</b>They stand 0.6 m out from the wall to shade the glass and keep rain off.</li>
-        <li><b>Hoods over the rest</b>A single long one covers the kitchen door and window.</li>
+        <li><b>A deep porch over the door and dining window</b>The charcoal canopy shades both, with a wood ceiling and two downlights.</li>
+        <li><b>Wood slats at both ends of the porch</b>They cut low sun from the sides, let the breeze through and give privacy.</li>
+        <li><b>Concrete ledges over the windows</b>They stand 0.45 m out from the wall at the front and south to keep off rain and high sun.</li>
+        <li><b>Slat panels beside the two outer windows</b>Fixed panels are mainly for looks. Put them on sliding rails and they can close over the glass on hot afternoons.</li>
         <li><b>Grilles inside the glass</b>Thin flat bars that line up with the frames. One bedroom grille should open from inside as a fire escape.</li>
-        <li><b>Insect screens, and lights on sensors</b>Porch and kitchen door lights, plus low path lights. This matters with no fence or neighbours.</li>
+        <li><b>Insect screens, and lights on sensors</b>Wall lamps on the stone columns, a kitchen door light and low path lights. This matters with no fence or neighbours.</li>
       </ul>
     </div>
-    <figure><img src="img/dusk.jpg" width="1700" height="956" loading="lazy" alt="The house at dusk with porch and path lights on"><figcaption>Evening: porch light and three low path lights.</figcaption>
-    <img src="img/kitchen.jpg" width="1700" height="956" loading="lazy" alt="Kitchen door, south side and east wall with equipment" style="margin-top:22px"><figcaption>Kitchen side: the air-con units and inverter sit on the east wall, hidden from the front.</figcaption></figure>
+    <figure><img src="img/dusk.jpg" width="1600" height="900" loading="lazy" alt="The house at dusk with porch and path lights on"><figcaption>Evening: porch lights, wall lamps and three low path lights.</figcaption>
+    <img src="img/kitchen.jpg" width="1600" height="900" loading="lazy" alt="Kitchen door, south side and east wall with equipment" style="margin-top:22px"><figcaption>Kitchen side: the air-con units and inverter sit on the east wall, hidden from the front.</figcaption></figure>
   </div>
 </section>
 
 <section class="band wall" id="materials">
-  <h2>Six finishes, all available from ordinary hardware suppliers</h2>
+  <h2>Six finishes taken from your initial design</h2>
   <div class="mats" id="mats"></div>
 </section>
 
 <section class="band" id="plan">
   <div class="two">
-    <div class="stack"><h2>Four small changes to your floor plan</h2>
-    <p>The room order, doors and main windows stay the same. The model already includes these.</p>
-    <p><b>Check the total area.</b> Your room sizes add up to a house of 77.8 sqm measured to the outside walls. Your sheet lists 71.8 sqm. With the 6 sqm porch, builders should price about 83.8 sqm, not 77.8.</p></div>
+    <div class="stack"><h2>Six changes to your floor plan</h2>
+    <p>The room order and doors stay the same. The model already includes these.</p>
+    <p><b>Total area.</b> The house is 84 sqm measured to the outside walls. The covered porch adds 6 sqm, so builders should price about 90 sqm.</p></div>
     <ul class="list" style="margin-top:0">
-      <li><b>Both bathrooms grow from 1.0 m to 1.2 m wide</b>A 1.0 m room is very tight once tiled. The space comes from the master bedroom, which becomes 4.2 × 3.4 m.</li>
+      <li><b>The house grows by 0.3 m west to east and 0.4 m south to north</b>The office becomes 3.8 × 3.4 m, the master bedroom 4.5 × 3.8 m, and the storage and pantry 1.8 × 1.8 m each.</li>
+      <li><b>Both bathrooms grow from 2.5 × 1.0 m to 2.8 × 1.2 m</b>A 1.0 m room is very tight once tiled.</li>
+      <li><b>The porch moves 0.7 m north</b>It now covers the front door and the dining window, as in your initial design. It is still 2 × 3 m. The three front windows shift slightly to suit.</li>
       <li><b>Shower only in the ensuite</b>A bathtub does not fit in this room.</li>
       <li><b>High windows in both bathrooms</b>They bring air and daylight without losing privacy. Your plan shows none.</li>
       <li><b>Small vents in the storage and pantry</b>These keep food and supplies dry.</li>
@@ -190,32 +198,52 @@ a{color:inherit}
   const $ = i => document.getElementById(i);
   $('elev').innerHTML = [['W', 'West: front and porch'], ['S', 'South: living room and kitchen door'], ['E', 'East: bathrooms, bedroom and equipment'], ['N', 'North: bedrooms, facing the garden']]
     .map(([k, t]) => `<figure><img src="img/e${k}.jpg" width="1300" height="604" loading="lazy" alt="${t}"><figcaption>${t}</figcaption></figure>`).join('');
-  $('mats').innerHTML = [['#eeeeea', 'White walls', 'Smooth plaster on concrete block, with washable exterior paint. Repaint about every 5 to 7 years.'],
-    ['#a3a5a4', 'Cement grey', 'Window boxes and the wall behind the porch. Painted plaster, not real exposed concrete.'],
-    ['#6f7273', 'Dark grey base', 'The bottom 0.45 m. It hides mud splashes, which matters on farm land.'],
-    ['#2b2e31', 'Charcoal metal', 'Window frames, slats, hoods and roof edge. Powder-coated aluminium or galvanised steel.'],
-    ['linear-gradient(90deg,#8a5a35 0 24%,#7c4f2d 24% 25%,#93623b 25% 49%,#7c4f2d 49% 50%,#875733 50% 74%,#7c4f2d 74% 75%,#91603a 75%)', 'Warm wood', 'Front door and benches only. Use a wood-look metal door if termites are a worry.'],
-    ['repeating-linear-gradient(90deg,#d5d9da 0 26px,#b4b9ba 26px 29px)', 'Pale metal roof', 'Long ribbed sheets in a light colour that reflects heat, with insulation under them.']]
+  $('mats').innerHTML = [['#ead9bb', 'Cream walls', 'Smooth plaster on concrete block, with washable exterior paint. A slightly darker tone at the base hides mud splashes.'],
+    ['#2b2f37', 'Charcoal roof band', 'The raised wall edge that hides the roof, and the porch canopy. Use the same colour on window frames.'],
+    ['repeating-linear-gradient(0deg,#8d867c 0 2px,transparent 2px 28px),repeating-linear-gradient(90deg,#a59c90 0 40px,#8f887f 40px 43px,#b5aa9b 43px 88px,#8f887f 88px 91px)', 'Stone columns', 'Thin natural or cast stone fixed to the two concrete porch columns only, to keep the cost down.'],
+    ['repeating-linear-gradient(90deg,#9a582c 0 20px,#6d3c1c 20px 25px)', 'Warm wood slats', 'Wood-look aluminium lasts longest outdoors. Real wood needs oiling or sealing about every year.'],
+    ['linear-gradient(90deg,#a05c2f 0 49.5%,#7a4220 49.5% 50.5%,#a9633a 50.5%)', 'Wood doors and ceiling', 'Front and kitchen doors, and the porch ceiling. Use a wood-look metal door if termites are a worry.'],
+    ['#8f8980', 'Concrete ledges', 'Window ledges, porch floor and steps. Choose a non-slip finish for the steps.']]
     .map(([c, t, d]) => `<div><div class="sw" style="background:${c}"></div><h3>${t}</h3><p class="soft">${d}</p></div>`).join('');
 
   /* site plan: x east, y down = 20 - north */
   const r = (x, n, w, d, f, s = 'none', e = '') => `<rect x="${x}" y="${20 - n - d}" width="${w}" height="${d}" fill="${f}" stroke="${s}" stroke-width=".05" ${e}/>`, t = (x, n, s, e = '') => `<text x="${x}" y="${20 - n}" text-anchor="middle" ${e}>${s}</text>`;
   let g = r(-3.6, -3.5, 3, 25, 'var(--line)') + r(-.6, -3.5, 17.6, 2.9, 'var(--line)') + r(0, 0, 15, 20, 'var(--lawn)', 'var(--ink)');
-  for (let x = .3; x < 2; x += .55) g += r(x - .2, 7.63, .42, 1.3, 'var(--pave)');
-  for (let n = .35; n < 6.4; n += .6) g += r(3.15, n - .2, 1.1, .44, 'var(--pave)');
-  for (let n = 10.3; n < 15.1; n += .6) g += r(3.05, n - .2, .8, .44, 'var(--pave)');
-  for (let n = .4; n < 3.5; n += .6) g += r(9, n - .2, 1, .44, 'var(--pave)');
-  g += r(3.75, 15.2, 3.4, 3.4, 'var(--pave)', 'var(--line)') + r(2.1, 7.28, .7, 2, 'var(--pave)', 'var(--line)') + r(2.77, 6.78, 2, 3, 'var(--wall)', 'var(--ink)') + r(4.775, 4.505, 8.15, 9.55, 'var(--bg)', 'var(--ink)', 'style="stroke-width:.15"');
-  for (const l of [[8.65, 4.58, 8.65, 7.78], [4.85, 10.98, 8.65, 10.98], [8.65, 10.58, 8.65, 13.98], [8.65, 10.58, 12.85, 10.58], [10.35, 8.18, 10.35, 10.58], [10.35, 9.38, 12.85, 9.38], [10.35, 8.18, 12.85, 8.18], [11.35, 4.58, 11.35, 8.18], [11.35, 6.38, 12.85, 6.38]]) g += `<line x1="${l[0]}" y1="${20 - l[1]}" x2="${l[2]}" y2="${20 - l[3]}" stroke="var(--ink)" stroke-width=".07"/>`;
+  for (let x = .3; x < 1.6; x += .55) g += r(x - .2, 8.23, .42, 1.5, 'var(--pave)');
+  for (let n = .35; n < 7.1; n += .6) g += r(1.83, n - .2, .95, .44, 'var(--pave)');
+  for (let n = 10.83; n < 15.1; n += .6) g += r(1.88 + (n - 10.48) * .4, n - .2, .85, .44, 'var(--pave)');
+  for (let n = .4; n < 3.5; n += .6) g += r(8.75, n - .2, 1, .44, 'var(--pave)');
+  g += r(3.75, 15.2, 3.4, 3.4, 'var(--pave)', 'var(--line)') + r(1.865, 7.48, .7, 3, 'var(--pave)', 'var(--line)') + r(2.525, 7.48, 2, 3, 'var(--wall)', 'var(--ink)') + r(4.525, 4.505, 8.45, 9.95, 'var(--bg)', 'var(--ink)', 'style="stroke-width:.15"');
+  for (const l of [[3.8, 0, 3.8, 3.2], [0, 6.4, 3.8, 6.4], [3.8, 6, 3.8, 9.8], [3.8, 6, 8.3, 6], [5.5, 3.6, 5.5, 6], [5.5, 4.8, 8.3, 4.8], [5.5, 3.6, 8.3, 3.6], [6.5, 0, 6.5, 3.6], [6.5, 1.8, 8.3, 1.8]].map(([a, b, c, d]) => [a + 4.6, b + 4.58, c + 4.6, d + 4.58])) g += `<line x1="${l[0]}" y1="${20 - l[1]}" x2="${l[2]}" y2="${20 - l[3]}" stroke="var(--ink)" stroke-width=".07"/>`;
   const S = 'style="font-size:.46px"', s = 'style="font-size:.36px"';
-  g += t(6.75, 12.3, 'Office', S) + t(10.75, 12.1, 'Master bedroom', S) + t(6.75, 9.2, 'Dining', S) + t(6.75, 6, 'Living', S) + t(10, 6.2, 'Kitchen', S) + t(11.6, 9.85, 'Ensuite', s) + t(11.6, 8.65, 'CR', s) + t(12.1, 7.1, 'Store', s) + t(12.1, 5.35, 'Pantry', s) + t(3.77, 8.15, 'Porch', S);
-  for (const [x, n, q] of [[2.2, 16.6, 2.5], [8.6, 17.9, 2.1]]) g += `<circle cx="${x}" cy="${20 - n}" r="${q}" fill="var(--leaf)" opacity=".72"/><circle cx="${x}" cy="${20 - n}" r=".17" fill="#5b4a3c"/>` + t(x, n + .5, 'Mango', S);
+  /* rooms: name, centre x and n inside the house, west-east size, south-north size */
+  const RM = [['Office', 1.9, 8.1, 3.8, 3.4], ['Master bedroom', 6.05, 7.9, 4.5, 3.8], ['Dining', 1.9, 4.8, 3.8, 3.2], ['Living', 1.9, 1.6, 3.8, 3.2], ['Kitchen', 5.05, 1.42, 2.7, 3.6], ['Ensuite', 6.9, 5.4, 2.8, 1.2], ['CR + laundry', 6.9, 4.2, 2.8, 1.2], ['Storage', 7.4, 2.7, 1.8, 1.8], ['Pantry', 7.4, .9, 1.8, 1.8], ['Porch', -1.08, 4.4, 2, 3]];
+  const rooms = (ox, oy, a, b) => RM.map(([n, x, y, w, d]) => { const f = v => v.toFixed(1), sm = w < 2.9 && d < 3, one = w > 2.1, L = one ? [`${f(w)} × ${f(d)} m`] : [`${f(w)} ×`, `${f(d)} m`], fa = one ? (sm ? b : a) : b * .9, h = b * 1.2, top = oy - y - (L.length * h) / 2 + fa * .3;
+    return `<text x="${ox + x}" y="${top}" text-anchor="middle" style="font-size:${fa}px;font-weight:600">${n}</text>` + L.map((l, k) => `<text x="${ox + x}" y="${top + h * (k + 1)}" text-anchor="middle" style="font-size:${b}px">${l}</text>`).join(''); }).join('');
+  g += rooms(4.6, 15.42, .46, .36);
+  for (const [x, n, q] of [[2.1, 17.2, 2.5], [8.6, 18, 2]]) g += `<circle cx="${x}" cy="${20 - n}" r="${q}" fill="var(--leaf)" opacity=".72"/><circle cx="${x}" cy="${20 - n}" r=".17" fill="#5b4a3c"/>` + t(x, n + .5, 'Mango', S);
   g += t(5.75, 16.75, 'Seating', S) + r(11, 1.5, 2.4, 1.3, 'none', 'var(--ink)', 'stroke-dasharray=".2 .15"') + t(12.2, 2, 'Septic', s);
   const dm = (x1, n1, x2, n2, tx, tn, l) => `<line x1="${x1}" y1="${20 - n1}" x2="${x2}" y2="${20 - n2}" stroke="#c97a00" stroke-width=".07"/>` + `<text x="${tx}" y="${20 - tn}" text-anchor="middle" ${S}>${l}</text>`;
-  g += dm(12.93, 12.9, 15, 12.9, 13.97, 13.1, '2.1 m') + dm(7.4, 0, 7.4, 4.5, 8.1, 2.1, '4.5 m') + dm(11.9, 14.06, 11.9, 20, 12.7, 16.8, '5.9 m') + dm(0, 5.7, 4.77, 5.7, 1.5, 5.95, '4.8 m');
+  g += dm(12.975, 12.9, 15, 12.9, 13.97, 13.1, '2.0 m') + dm(7.4, 0, 7.4, 4.5, 8.1, 2.1, '4.5 m') + dm(11.9, 14.46, 11.9, 20, 12.7, 17, '5.5 m') + dm(0, 5.7, 4.525, 5.7, 1.05, 5.95, '4.5 m');
   g += t(7.5, 20.45, '15 m') + `<text x="15.7" y="10" text-anchor="middle" transform="rotate(90 15.7 10)">20 m</text>` + t(7.5, -2.3, 'South road') + `<text x="-2.1" y="10" text-anchor="middle" transform="rotate(-90 -2.1 10)">West road</text>`;
   g += `<path d="M16.2 1.3l.45 1.3-.45-.3-.45.3z" fill="var(--ink)"/>` + `<text x="16.2" y=".95" text-anchor="middle" ${S}>N</text>`;
   $('plot').innerHTML = g;
+
+  /* larger measured plan of the house: x east, y = 9.8 - north */
+  const ln = (x1, n1, x2, n2, c, w) => `<line x1="${x1}" y1="${9.8 - n1}" x2="${x2}" y2="${9.8 - n2}" stroke="${c}" stroke-width="${w}"/>`, I = 'var(--ink)', B = 'var(--bg)';
+  let q = `<rect x="-2.08" y="3.9" width="2" height="3" fill="var(--wall)" stroke="${I}" stroke-width=".05"/><rect width="8.3" height="9.8" fill="${B}" stroke="${I}" stroke-width=".15"/>`;
+  for (const l of [[3.8, 0, 3.8, 3.2], [0, 6.4, 3.8, 6.4], [3.8, 6, 3.8, 9.8], [3.8, 6, 8.3, 6], [5.5, 3.6, 5.5, 6], [5.5, 4.8, 8.3, 4.8], [5.5, 3.6, 8.3, 3.6], [6.5, 0, 6.5, 3.6], [6.5, 1.8, 8.3, 1.8]]) q += ln(...l, I, .1);
+  /* windows */
+  for (const [x1, n1, x2, n2] of [[0, .35, 0, 1.95], [0, 4.6, 0, 5.7], [0, 7.4, 0, 8.9], [1, 0, 2.8, 0], [5.3, 0, 6.3, 0], [8.3, .65, 8.3, 1.15], [8.3, 2.35, 8.3, 2.85], [8.3, 3.9, 8.3, 4.5], [8.3, 5.1, 8.3, 5.7], [8.3, 7.2, 8.3, 8.3], [1.1, 9.8, 2.6, 9.8], [4.6, 9.8, 5.6, 9.8], [6.6, 9.8, 7.6, 9.8]]) q += ln(x1, n1, x2, n2, B, .11) + ln(x1, n1, x2, n2, '#3f93c9', .05);
+  /* doors: hinge, closed end, open end */
+  for (const [hx, hn, cx, cn, ox, on] of [[0, 3.2, 0, 4.2, 1, 3.2], [4.25, 0, 5.05, 0, 4.25, -.8], [3.6, 6.4, 2.8, 6.4, 3.6, 7.2], [4, 6, 4.8, 6, 4, 6.8], [8.1, 6, 7.4, 6, 8.1, 6.7], [5.65, 3.6, 6.35, 3.6, 5.65, 2.9], [6.5, 2, 6.5, 2.7, 5.8, 2], [6.5, .2, 6.5, .9, 5.8, .2]]) { const d = Math.hypot(cx - hx, cn - hn), sw = (cx - hx) * (on - hn) - (cn - hn) * (ox - hx) > 0 ? 0 : 1; q += ln(hx, hn, cx, cn, B, .17) + ln(hx, hn, ox, on, I, .04) + `<path d="M${cx} ${9.8 - cn}A${d} ${d} 0 0 ${sw} ${ox} ${9.8 - on}" fill="none" stroke="${I}" stroke-width=".025"/>`; }
+  q += rooms(0, 9.8, .4, .36);
+  /* measurement lines */
+  const A = '#c97a00', dt = 'text-anchor="middle" style="font-size:.36px"';
+  const hz = (y, P) => P.slice(1).map((v, k) => { const u = P[k]; return ln(u, 9.8 - y, v, 9.8 - y, A, .035) + [u, v].map(e => ln(e, 9.8 - y - .12, e, 9.8 - y + .12, A, .05)).join('') + `<text x="${(u + v) / 2}" y="${y - .14}" ${dt}>${(v - u).toFixed(1)} m</text>`; }).join('');
+  const vt = (x, P, c) => P.slice(1).map((v, k) => { const u = P[k], m = 9.8 - (u + v) / 2; return ln(x, u, x, v, A, .035) + [u, v].map(e => ln(x - .12, e, x + .12, e, A, .05)).join('') + `<text x="${x - .14}" y="${m}" transform="rotate(-90 ${x - .14} ${m})" ${dt}>${(v - u).toFixed(1)} m</text>`; }).join('');
+  q += hz(-.55, [0, 3.8, 8.3]) + hz(-1.3, [0, 8.3]) + hz(11.25, [0, 3.8, 6.5, 8.3]) + vt(9.15, [0, 3.6, 4.8, 6, 9.8]) + vt(9.9, [0, 9.8]) + vt(-2.5, [0, 3.2, 6.4, 9.8]);
+  $('inside').innerHTML = q;
 }
 </script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
