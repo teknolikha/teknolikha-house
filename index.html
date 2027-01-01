@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Farm bungalow exterior concept</title>
+<meta name="claude:search" content="Exterior design concept for a single-storey modern minimalist bungalow on a 15 by 20 m farm lot. Shows rendered views, a 3D model to turn and zoom, four elevations, a site plan, roof and solar layout, mango garden, materials, floor plan changes and a budget split in pesos. White, grey and charcoal look. Also called a house design, architectural concept or perspective.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1d1e);--ink:light-dark(#232628,#eceae5);--soft:light-dark(#5b6062,#aeb2b2);--wall:light-dark(#e6e6e2,#282b2c);--line:light-dark(#cfcfca,#43484a);--mango:#f2a32c;--lawn:light-dark(#c9d8ae,#3c4c2c);--leaf:light-dark(#6f9450,#6a8f4a);--pave:light-dark(#fff,#8b8e8d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(25px,3.2vw,36px);line-height:1.1;font-weight:600;letter-spacing:-.015em;max-width:24ch;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;font-weight:600}
+p,li{max-width:68ch}
+.band{padding:clamp(36px,5vw,72px) max(16px,calc((100vw - 1240px)/2),4vw)}
+.wall{background:var(--wall)}
+.char{background:#26292b;color:#efede8;--soft:#b4b7b6;--line:#4a4f51}
+.stack>*+*{margin-top:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3.5vw,52px);align-items:start}
+.soft{color:var(--soft)}
+figcaption{padding-top:8px;font-size:14px;color:var(--soft)}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 52px;align-items:end;padding-block:clamp(22px,3vw,40px)}
+nav{display:flex;overflow-x:auto;gap:4px 22px;padding:0 max(16px,calc((100vw - 1240px)/2),4vw);border-block:1px solid var(--line)}
+nav a{flex:none;padding:12px 0;color:inherit;text-decoration:none;font-size:15px}nav a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--mango);outline-offset:2px}
+#stage{position:relative;aspect-ratio:16/9;background:#b9cbd6;overflow:hidden;margin-top:22px}
+#stage img,#stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;touch-action:pan-y}
+#stage canvas{opacity:0;cursor:grab}#stage.on canvas{opacity:1}
+#load{position:absolute;left:12px;bottom:12px;background:#26292b;color:#fff;padding:6px 12px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border:1px solid #6b7072;background:transparent;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--mango);border-color:var(--mango);color:#231a08}
+.elev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:24px}
+dl.key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+dl.key dt{font-size:14px;color:var(--soft)}dl.key dd{font-size:clamp(21px,2.5vw,29px);font-weight:600;line-height:1.2}
+.mats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+.sw{height:112px;margin-bottom:12px;border:1px solid var(--line)}
+.list{list-style:none;padding:0;margin-top:20px}.list li{padding:14px 0;border-top:1px solid var(--line);max-width:none}.list b{display:block;font-weight:600}
+.cost{margin-top:22px}.cost div{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 6.2em;gap:4px 16px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.cost i{display:block;height:16px;background:#8d9091}.cost .hi i{background:var(--mango)}.cost span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.cost .sum{font-weight:600;border-top:2px solid var(--ink)}
+.flag{border:2px solid var(--mango);padding:20px 22px}
+svg text{fill:var(--ink);font:500 .5px "Instrument Sans",system-ui,sans-serif}
+a{color:inherit}
+@media(max-width:760px){.two,.intro,.elev{grid-template-columns:minmax(0,1fr)}.mats,dl.key{grid-template-columns:repeat(2,minmax(0,1fr))}.cost div{grid-template-columns:minmax(0,1fr) 6.2em}.cost i{grid-column:1/-1;grid-row:2}.cost .sum i{display:none}#stage{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/hero.jpg" width="1700" height="956" alt="White flat-roofed bungalow seen from the corner of the two roads, with a grey porch, wood door and mango trees beside a seating area">
+  <div class="band intro">
+    <h1>A white farm bungalow with a hidden solar roof and a mango-shaded garden</h1>
+    <p>Your floor plan, kept almost as drawn, in a modern minimalist shell: white walls, grey window frames, charcoal metal and one warm wood door. The house sits to the south-east of the lot, which leaves the cooler north side for the garden.</p>
+  </div>
+</header>
+<nav aria-label="Sections"><a href="#model">3D model</a><a href="#sides">Four sides</a><a href="#site">Site plan</a><a href="#garden">Garden</a><a href="#roof">Roof and solar</a><a href="#heat">Heat and security</a><a href="#materials">Materials</a><a href="#plan">Floor plan changes</a><a href="#budget">Budget</a><a href="#next">Next steps</a></nav>
+
+<section class="band char" id="model">
+  <h2>Walk around the house</h2>
+  <p class="soft" style="margin-top:10px">Drag to turn. After your first click or touch, scroll or pinch to zoom. The picture sharpens when you stop.</p>
+  <div id="stage"><img src="img/front.jpg" alt="Front of the house facing the west road"><canvas id="view" aria-label="3D model of the house"></canvas><div id="load" role="status">Loading the 3D model</div></div>
+  <div class="btns" id="cams"></div>
+</section>
+
+<section class="band" id="sides">
+  <h2>The main windows and doors follow your floor plan</h2>
+  <div class="elev" id="elev"></div>
+  <dl class="key">
+    <div><dt>Main walls</dt><dd>8.15 × 9.55 m</dd></div>
+    <div><dt>Ground to roof edge</dt><dd>4.8 m</dd></div>
+    <div><dt>Ceiling height</dt><dd>3.0 m</dd></div>
+    <div><dt>Floor above ground</dt><dd>0.45 m</dd></div>
+  </dl>
+</section>
+
+<section class="band wall" id="site">
+  <div class="two">
+    <figure><svg id="plot" viewBox="-3.6 -1.5 20.6 25" role="img" aria-label="Site plan of the 15 by 20 metre lot with house, garden, paths and roads"></svg></figure>
+    <div class="stack">
+      <h2>The house moves off the boundary; the garden goes north</h2>
+      <ul class="list">
+        <li><b>East side: about 2.1 m clear</b>Your drawing shows the house almost on the east line. This gives the bedroom and bathroom windows air and matches the 2 m side yard commonly cited for detached houses.</li>
+        <li><b>South side: 4.5 m clear</b>Enough for a front yard along the second road, a kitchen path and the septic tank.</li>
+        <li><b>North side: about 6 m clear</b>Room for two mango trees and the seating area. The sun is mostly in the south from about September to April, so trees here shade the solar panels least.</li>
+        <li><b>West side: 4.8 m to the wall, 2.8 m to the porch</b>Ask the building office whether the porch may stand inside the front yard.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="garden">
+  <div class="two">
+    <figure><img src="img/garden.jpg" width="1700" height="956" loading="lazy" alt="Paved seating area with bench, table and chairs beside a mango tree"><figcaption>The garden with trees kept at 4 to 5 m. New trees will start much smaller.</figcaption></figure>
+    <div class="stack">
+      <h2>Two mango trees shade a simple paved square</h2>
+      <p>The seating area is 3.4 × 3.4 m of plain concrete pavers, with an L-shaped bench, a low table and two chairs for about six people. One tree stands to the west to block the afternoon sun. The other stands to the east for the morning.</p>
+      <p><b>Buy grafted mango trees.</b> They stay smaller and usually fruit in about 3 to 5 years. Prune yearly to 4 to 5 m tall, or they will outgrow this lot and shade the roof.</p>
+      <p><b>Keep them 2 m or more from the lot lines</b> and at least 3.5 m from the house and well away from the septic tank. They are drawn that way here.</p>
+      <p><b>For the first few years,</b> use a large garden umbrella with a heavy base. Real tree shade takes time.</p>
+      <p class="soft">Low grasses and shrubs along the walls need little care. The lawn can wait until the house is finished.</p>
+    </div>
+  </div>
+</section>
+
+<section class="char" id="roof">
+  <img src="img/roof.jpg" width="1700" height="956" loading="lazy" alt="Roof from above showing ten solar panels behind the parapet">
+  <div class="band">
+    <h2>It looks flat from the road, but it drains like a proper roof</h2>
+    <dl class="key">
+      <div><dt>Panels shown</dt><dd>10</dd></div>
+      <div><dt>System size</dt><dd>about 5.8 kWp</dd></div>
+      <div><dt>Typical output</dt><dd>about 20 kWh a day</dd></div>
+      <div><dt>Battery to start</dt><dd>about 10 kWh</dd></div>
+    </dl>
+    <div class="two" style="margin-top:26px">
+      <ul class="list" style="margin-top:0">
+        <li><b>Metal roof with a 5° fall to the south</b>Full-length sheets with no joints, insulation below, and a wide gutter behind the south wall.</li>
+        <li><b>Panels lie along the slope</b>They face south and catch less wind in a typhoon than panels on raised frames.</li>
+        <li><b>Walking space all round</b>There is a 0.6 m gap between rows for cleaning. Almost-flat panels hold dust, so rinse them in the dry months.</li>
+      </ul>
+      <ul class="list" style="margin-top:0">
+        <li><b>Two outlets and an overflow</b>If leaves block one drain, water must spill outside, never into the ceiling. Clear the gutter before the rainy season.</li>
+        <li><b>Inverter and battery on the east wall</b>Shaded after midday, under a small cover, close to the electrical panel. Choose outdoor-rated units.</li>
+        <li><b>Put the pipes and roof brackets in now</b>Even if you buy solar later, this avoids drilling a finished roof.</li>
+      </ul>
+    </div>
+    <p class="soft" style="margin-top:18px">Output assumes about 4.5 hours of full sun and normal losses. An installer should size the system from your appliance list. One or two 1-hp inverter air conditioners are the largest load.</p>
+  </div>
+</section>
+
+<section class="band" id="heat">
+  <div class="two">
+    <div class="stack">
+      <h2>The front faces the hot afternoon sun, so it does the most work</h2>
+      <ul class="list">
+        <li><b>Porch roof extended to the dining window</b>One canopy shades the door, the porch and the glass.</li>
+        <li><b>Charcoal screen beside the porch</b>Vertical metal slats cut low sun and give the dining table privacy.</li>
+        <li><b>Grey boxes around the other two front windows</b>They stand 0.6 m out from the wall to shade the glass and keep rain off.</li>
+        <li><b>Hoods over the rest</b>A single long one covers the kitchen door and window.</li>
+        <li><b>Grilles inside the glass</b>Thin flat bars that line up with the frames. One bedroom grille should open from inside as a fire escape.</li>
+        <li><b>Insect screens, and lights on sensors</b>Porch and kitchen door lights, plus low path lights. This matters with no fence or neighbours.</li>
+      </ul>
+    </div>
+    <figure><img src="img/dusk.jpg" width="1700" height="956" loading="lazy" alt="The house at dusk with porch and path lights on"><figcaption>Evening: porch light and three low path lights.</figcaption>
+    <img src="img/kitchen.jpg" width="1700" height="956" loading="lazy" alt="Kitchen door, south side and east wall with equipment" style="margin-top:22px"><figcaption>Kitchen side: the air-con units and inverter sit on the east wall, hidden from the front.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band wall" id="materials">
+  <h2>Six finishes, all available from ordinary hardware suppliers</h2>
+  <div class="mats" id="mats"></div>
+</section>
+
+<section class="band" id="plan">
+  <div class="two">
+    <div class="stack"><h2>Four small changes to your floor plan</h2>
+    <p>The room order, doors and main windows stay the same. The model already includes these.</p>
+    <p><b>Check the total area.</b> Your room sizes add up to a house of 77.8 sqm measured to the outside walls. Your sheet lists 71.8 sqm. With the 6 sqm porch, builders should price about 83.8 sqm, not 77.8.</p></div>
+    <ul class="list" style="margin-top:0">
+      <li><b>Both bathrooms grow from 1.0 m to 1.2 m wide</b>A 1.0 m room is very tight once tiled. The space comes from the master bedroom, which becomes 4.2 × 3.4 m.</li>
+      <li><b>Shower only in the ensuite</b>A bathtub does not fit in this room.</li>
+      <li><b>High windows in both bathrooms</b>They bring air and daylight without losing privacy. Your plan shows none.</li>
+      <li><b>Small vents in the storage and pantry</b>These keep food and supplies dry.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band wall" id="budget">
+  <h2>₱2.5 million can build this with basic finishes. ₱2.0 million means the cheapest ones</h2>
+  <p style="margin-top:12px">I assumed Philippine pesos. Your figure includes permits and professional fees, so about ₱2.19 million is left for building after a small reserve. That is about ₱26,000 per sqm, at the top of one contractor's 2026 economy range (₱20,000 to ₱26,000) and just under its standard range (₱27,000 to ₱38,000).</p>
+  <div class="cost" id="cost"></div>
+  <p class="soft" style="margin-top:12px">This split is my planning estimate, not a quotation. Get at least three itemised bids from builders in your province.</p>
+  <div class="two" style="margin-top:34px">
+    <div class="flag stack"><h3>Not included, so plan extra money</h3>
+      <ul style="padding-left:20px">
+        <li>Solar with battery: roughly ₱400,000 to ₱500,000 or more</li>
+        <li>Septic tank and water and power connections. You need these to live in the house, so get a price first</li>
+        <li>Air-con units, loose furniture and appliances</li>
+        <li>Garden paving, seating and trees</li>
+      </ul></div>
+    <div class="stack"><h3>If bids come in too high, cut in this order</h3>
+      <ol style="padding-left:20px">
+        <li>Add the path lights and planting beds later.</li>
+        <li>Use a plain painted wall behind the porch, and add the metal screen later.</li>
+        <li>Leave the built-in wardrobe and upper kitchen cabinets for later.</li>
+        <li>Use metal hoods in place of the two grey window boxes.</li>
+      </ol>
+      <p><b>Do not cut</b> steel, concrete, roof sheets, gutter, waterproofing or wiring.</p></div>
+  </div>
+</section>
+
+<section class="band char" id="next">
+  <h2>What to do next</h2>
+  <div class="two" style="margin-top:20px">
+    <ol style="padding-left:20px" class="stack">
+      <li>Confirm the land may be used for a house. Farm land can need reclassification or conversion first.</li>
+      <li>Ask the municipal building office for the required yards on a corner lot, and about the porch.</li>
+      <li>Have the soil checked, especially if it was a rice field. Soft ground changes the foundation cost.</li>
+      <li>Give this concept to a licensed architect and a civil engineer for the signed permit drawings.</li>
+      <li>Collect bids, then decide on the finishes.</li>
+    </ol>
+    <div class="stack soft">
+      <p>This is a concept for discussion, not a construction drawing. Columns, beams, footings, roof fixing and typhoon and earthquake strength must be designed by the engineer.</p>
+      <p>Sources: building cost per sqm from <a href="https://aedoconstruction.com/blog/house-construction-cost-philippines-2026/">AEDO Construction, 2026</a>. Yard sizes from <a href="https://aedoconstruction.com/blog/building-setback-requirements-philippines/">AEDO's summary of the building code rules</a>. Solar: <a href="https://unbox.ph/featured/solar-grid-guide-philippines-2026/amp/">Unbox.ph, 2026</a> gives ₱300,000 to ₱350,000 for a 5 kW hybrid system; the higher range here is my allowance for a 10 kWh battery.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+  const $ = i => document.getElementById(i);
+  $('elev').innerHTML = [['W', 'West: front and porch'], ['S', 'South: living room and kitchen door'], ['E', 'East: bathrooms, bedroom and equipment'], ['N', 'North: bedrooms, facing the garden']]
+    .map(([k, t]) => `<figure><img src="img/e${k}.jpg" width="1300" height="604" loading="lazy" alt="${t}"><figcaption>${t}</figcaption></figure>`).join('');
+  $('mats').innerHTML = [['#eeeeea', 'White walls', 'Smooth plaster on concrete block, with washable exterior paint. Repaint about every 5 to 7 years.'],
+    ['#a3a5a4', 'Cement grey', 'Window boxes and the wall behind the porch. Painted plaster, not real exposed concrete.'],
+    ['#6f7273', 'Dark grey base', 'The bottom 0.45 m. It hides mud splashes, which matters on farm land.'],
+    ['#2b2e31', 'Charcoal metal', 'Window frames, slats, hoods and roof edge. Powder-coated aluminium or galvanised steel.'],
+    ['linear-gradient(90deg,#8a5a35 0 24%,#7c4f2d 24% 25%,#93623b 25% 49%,#7c4f2d 49% 50%,#875733 50% 74%,#7c4f2d 74% 75%,#91603a 75%)', 'Warm wood', 'Front door and benches only. Use a wood-look metal door if termites are a worry.'],
+    ['repeating-linear-gradient(90deg,#d5d9da 0 26px,#b4b9ba 26px 29px)', 'Pale metal roof', 'Long ribbed sheets in a light colour that reflects heat, with insulation under them.']]
+    .map(([c, t, d]) => `<div><div class="sw" style="background:${c}"></div><h3>${t}</h3><p class="soft">${d}</p></div>`).join('');
+  const C = [['Walls, columns and beams', 560], ['Ground work, footings and floor slab', 330], ['Roof, parapet, gutter and insulation', 300], ['Windows, doors, grilles and screens', 270], ['Tiles, ceilings and paint', 260], ['Reserve for surprises', 160, 1], ['Permits and professional fees', 150, 1], ['Plumbing and two bathrooms', 150], ['Electrical and lights', 150], ['Kitchen counter and wardrobe', 100], ['Canopy, window boxes and slat screen', 70]];
+  const sum = C.reduce((a, c) => a + c[1], 0), P = v => '₱' + (v * 1000).toLocaleString('en-US');
+  $('cost').innerHTML = C.map(([t, v, h]) => `<div${h ? ' class="hi"' : ''}><span>${t}</span><i style="width:${v / 5.6}%"></i><span>${P(v)}</span></div>`).join('') + `<div class="sum"><span>Total</span><i style="visibility:hidden"></i><span>${P(sum)}</span></div>`;
+
+  /* site plan: x east, y down = 20 - north */
+  const r = (x, n, w, d, f, s = 'none', e = '') => `<rect x="${x}" y="${20 - n - d}" width="${w}" height="${d}" fill="${f}" stroke="${s}" stroke-width=".05" ${e}/>`, t = (x, n, s, e = '') => `<text x="${x}" y="${20 - n}" text-anchor="middle" ${e}>${s}</text>`;
+  let g = r(-3.6, -3.5, 3, 25, 'var(--line)') + r(-.6, -3.5, 17.6, 2.9, 'var(--line)') + r(0, 0, 15, 20, 'var(--lawn)', 'var(--ink)');
+  for (let x = .3; x < 2; x += .55) g += r(x - .2, 7.63, .42, 1.3, 'var(--pave)');
+  for (let n = .35; n < 6.4; n += .6) g += r(3.15, n - .2, 1.1, .44, 'var(--pave)');
+  for (let n = 10.3; n < 15.1; n += .6) g += r(3.05, n - .2, .8, .44, 'var(--pave)');
+  for (let n = .4; n < 3.5; n += .6) g += r(9, n - .2, 1, .44, 'var(--pave)');
+  g += r(3.75, 15.2, 3.4, 3.4, 'var(--pave)', 'var(--line)') + r(2.1, 7.28, .7, 2, 'var(--pave)', 'var(--line)') + r(2.77, 6.78, 2, 3, 'var(--wall)', 'var(--ink)') + r(4.775, 4.505, 8.15, 9.55, 'var(--bg)', 'var(--ink)', 'style="stroke-width:.15"');
+  for (const l of [[8.65, 4.58, 8.65, 7.78], [4.85, 10.98, 8.65, 10.98], [8.65, 10.58, 8.65, 13.98], [8.65, 10.58, 12.85, 10.58], [10.35, 8.18, 10.35, 10.58], [10.35, 9.38, 12.85, 9.38], [10.35, 8.18, 12.85, 8.18], [11.35, 4.58, 11.35, 8.18], [11.35, 6.38, 12.85, 6.38]]) g += `<line x1="${l[0]}" y1="${20 - l[1]}" x2="${l[2]}" y2="${20 - l[3]}" stroke="var(--ink)" stroke-width=".07"/>`;
+  const S = 'style="font-size:.46px"', s = 'style="font-size:.36px"';
+  g += t(6.75, 12.3, 'Office', S) + t(10.75, 12.1, 'Master bedroom', S) + t(6.75, 9.2, 'Dining', S) + t(6.75, 6, 'Living', S) + t(10, 6.2, 'Kitchen', S) + t(11.6, 9.85, 'Ensuite', s) + t(11.6, 8.65, 'CR', s) + t(12.1, 7.1, 'Store', s) + t(12.1, 5.35, 'Pantry', s) + t(3.77, 8.15, 'Porch', S);
+  for (const [x, n, q] of [[2.2, 16.6, 2.5], [8.6, 17.9, 2.1]]) g += `<circle cx="${x}" cy="${20 - n}" r="${q}" fill="var(--leaf)" opacity=".72"/><circle cx="${x}" cy="${20 - n}" r=".17" fill="#5b4a3c"/>` + t(x, n + .5, 'Mango', S);
+  g += t(5.75, 16.75, 'Seating', S) + r(11, 1.5, 2.4, 1.3, 'none', 'var(--ink)', 'stroke-dasharray=".2 .15"') + t(12.2, 2, 'Septic', s);
+  const dm = (x1, n1, x2, n2, tx, tn, l) => `<line x1="${x1}" y1="${20 - n1}" x2="${x2}" y2="${20 - n2}" stroke="#c97a00" stroke-width=".07"/>` + `<text x="${tx}" y="${20 - tn}" text-anchor="middle" ${S}>${l}</text>`;
+  g += dm(12.93, 12.9, 15, 12.9, 13.97, 13.1, '2.1 m') + dm(7.4, 0, 7.4, 4.5, 8.1, 2.1, '4.5 m') + dm(11.9, 14.06, 11.9, 20, 12.7, 16.8, '5.9 m') + dm(0, 5.7, 4.77, 5.7, 1.5, 5.95, '4.8 m');
+  g += t(7.5, 20.45, '15 m') + `<text x="15.7" y="10" text-anchor="middle" transform="rotate(90 15.7 10)">20 m</text>` + t(7.5, -2.3, 'South road') + `<text x="-2.1" y="10" text-anchor="middle" transform="rotate(-90 -2.1 10)">West road</text>`;
+  g += `<path d="M16.2 1.3l.45 1.3-.45-.3-.45.3z" fill="var(--ink)"/>` + `<text x="16.2" y=".95" text-anchor="middle" ${S}>N</text>`;
+  $('plot').innerHTML = g;
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="scene.js"></script>
+<script>
+{
+  const st = document.getElementById('stage'), cv = document.getElementById('view'), ld = document.getElementById('load'), box = document.getElementById('cams');
+  const V = {Front: [[-9.5, 9.3, 2.4], [5, 8.8, 2]], 'Road corner': [[-9, -4, 3], [7, 8.8, 1.9]], Garden: [[-3.5, 20.5, 3.2], [6, 15.5, 1.2]], Roof: [[17.5, -5.5, 14], [8.6, 9.6, 1.6]], 'Kitchen side': [[20, -4, 3.4], [8.8, 8, 1.9]], 'From above': [[7.4, 7.5, 36], [7.5, 9.8, 0]]};
+  let R, W, cam, ctl, seen = false, raf = 0;
+  const fail = () => { ld.textContent = 'The 3D model could not start here. The pictures on this page show the same design.'; };
+  const size = () => { const b = st.getBoundingClientRect(), k = Math.min(devicePixelRatio || 1, 1.5, 1500 / b.width); R.size(Math.round(b.width * k), Math.round(b.height * k)); cam.aspect = b.width / b.height; cam.fov = b.width < 600 ? 50 : 40; cam.updateProjectionMatrix(); wake(); };
+  const wake = () => { if (R) R.reset(); if (!raf && seen) raf = requestAnimationFrame(tick); };
+  const tick = () => { raf = 0; if (!seen) return; ctl.update(); R.pass(cam); if (R.n < 40) raf = requestAnimationFrame(tick); };
+  const go = k => { const [p, t] = V[k]; cam.position.set(p[0], p[2], -p[1]); ctl.target.set(t[0], t[2], -t[1]); ctl.update(); for (const b of box.children) b.setAttribute('aria-pressed', b.textContent === k); wake(); };
+  box.innerHTML = Object.keys(V).map((k, i) => `<button type="button" id="cam${i}" aria-pressed="${!i}">${k}</button>`).join('');
+  const start = () => {
+    try {
+      const small = innerWidth < 700; W = buildScene({quality: small ? .4 : .75}); W.lot.visible = true; R = new SoftRenderer(cv, {shadow: small ? 1024 : 2048}); R.use(W);
+      cam = new THREE.PerspectiveCamera(40, 16 / 9, .1, 2000); ctl = new THREE.OrbitControls(cam, cv); ctl.enablePan = false; ctl.enableZoom = false; cv.style.touchAction = 'pan-y'; cv.addEventListener('pointerdown', () => { ctl.enableZoom = true; }); cv.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') ctl.enableZoom = false; }); ctl.minDistance = 5; ctl.maxDistance = 42; ctl.maxPolarAngle = 1.53; ctl.addEventListener('change', wake);
+      size(); go('Front'); st.classList.add('on'); ld.hidden = true;
+      const ro = new ResizeObserver(size); ro.observe(st);
+    } catch (e) { console.error(e); R = null; fail(); }
+  };
+  box.addEventListener('click', e => { const b = e.target.closest('button'); if (b && R) go(b.textContent); });
+  const io = new IntersectionObserver(x => { seen = x[0].isIntersecting; if (!seen) return; if (!W) setTimeout(start, 60); else wake(); }, {rootMargin: '150px'}); io.observe(st);
+}
+</script>
+</body>
+</html>
